@@ -20,7 +20,7 @@
     "csstype": "^3.2.4",
     "hono": "^4.13.23",
     "honox": "0.1.63",
-    "satori": "^0.63.2",
+    "satori": "^0.64.3",
     "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5"
   },
