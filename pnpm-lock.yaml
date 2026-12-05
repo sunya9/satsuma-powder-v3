@@ -109,11 +109,11 @@ importers:
         specifier: ^3.2.4
         version: 3.2.4
       hono:
-        specifier: ^4.13.22
-        version: 4.13.22
+        specifier: ^4.13.23
+        version: 4.13.23
       honox:
         specifier: 0.1.63
-        version: 0.1.63(hono@4.13.22)(miniflare@4.20260714.0)(supports-color@10.2.2)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1))))
+        version: 0.1.63(hono@4.13.23)(miniflare@4.20260714.0)(supports-color@10.2.2)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1))))
       satori:
         specifier: ^0.63.2
         version: 0.63.2
@@ -126,13 +126,13 @@ importers:
     devDependencies:
       '@hono/vite-build':
         specifier: ^1.11.1
-        version: 1.11.1(hono@4.13.22)
+        version: 1.11.1(hono@4.13.23)
       '@hono/vite-dev-server':
         specifier: ^0.26.1
-        version: 0.26.1(hono@4.13.22)(miniflare@4.20260714.0)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1))))
+        version: 0.26.1(hono@4.13.23)(miniflare@4.20260714.0)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1))))
       '@hono/vite-ssg':
         specifier: ^0.3.3
-        version: 0.3.3(hono@4.13.22)
+        version: 0.3.3(hono@4.13.23)
       typescript:
         specifier: 'catalog:'
         version: 7.0.2
@@ -2772,9 +2772,6 @@ packages:
   '@types/node@18.19.130':
     resolution: {integrity: sha512-GRaXQx6jGfL8sKfaIDD6OupbIHBr9jv7Jnaml9tB7l4v068PAOXqfcujMMo5PhbIs6ggR1XODELqahT2R8v0fg==}
 
-  '@types/node@26.6.6':
-    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
-
   '@types/node@26.6.7':
     resolution: {integrity: sha512-tovuRfrUILu6v46bMG+BgXxMvsqPBx2WO2as8Rpln+JTff1dbexMtAM4KFTejmL0axsnSWViCW7MecUQpLuBRA==}
 
@@ -3861,8 +3858,8 @@ packages:
     resolution: {integrity: sha512-eSmmWE5bZTK2Nou4g0AI3zZ9rswp7GRKoKXS1BLUkvPviOqs4YTN1djQIqrXy9k5gEtdLPy86JjRwsNM9tnDcA==}
     engines: {node: '>=0.10.0'}
 
-  hono@4.13.22:
-    resolution: {integrity: sha512-wncKd5/40Pj8grx0RZ2fgNIicFEmVFwIHT5UFLTnphR8I6AQWFf9c2JoM6ZJ9g8y4pMzg3sNlCVNe0m2Yclg0Q==}
+  hono@4.13.23:
+    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
     engines: {node: '>=16.9.0'}
 
   honox@0.1.63:
@@ -6561,35 +6558,35 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@hono/node-server@1.19.19(hono@4.13.22)':
+  '@hono/node-server@1.19.19(hono@4.13.23)':
     dependencies:
-      hono: 4.13.22
+      hono: 4.13.23
 
-  '@hono/vite-build@1.11.1(hono@4.13.22)':
+  '@hono/vite-build@1.11.1(hono@4.13.23)':
     dependencies:
-      hono: 4.13.22
+      hono: 4.13.23
 
-  '@hono/vite-dev-server@0.25.3(hono@4.13.22)(miniflare@4.20260714.0)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1))))':
+  '@hono/vite-dev-server@0.25.3(hono@4.13.23)(miniflare@4.20260714.0)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1))))':
     dependencies:
-      '@hono/node-server': 1.19.19(hono@4.13.22)
-      hono: 4.13.22
+      '@hono/node-server': 1.19.19(hono@4.13.23)
+      hono: 4.13.23
       minimatch: 9.0.9
     optionalDependencies:
       miniflare: 4.20260714.0
       wrangler: 4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1)))
 
-  '@hono/vite-dev-server@0.26.1(hono@4.13.22)(miniflare@4.20260714.0)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1))))':
+  '@hono/vite-dev-server@0.26.1(hono@4.13.23)(miniflare@4.20260714.0)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1))))':
     dependencies:
-      '@hono/node-server': 1.19.19(hono@4.13.22)
-      hono: 4.13.22
+      '@hono/node-server': 1.19.19(hono@4.13.23)
+      hono: 4.13.23
       minimatch: 9.0.9
     optionalDependencies:
       miniflare: 4.20260714.0
       wrangler: 4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1)))
 
-  '@hono/vite-ssg@0.3.3(hono@4.13.22)':
+  '@hono/vite-ssg@0.3.3(hono@4.13.23)':
     dependencies:
-      hono: 4.13.22
+      hono: 4.13.23
 
   '@img/colour@1.1.0': {}
 
@@ -8056,10 +8053,6 @@ snapshots:
     dependencies:
       undici-types: 5.26.5
 
-  '@types/node@26.6.6':
-    dependencies:
-      undici-types: 8.9.0
-
   '@types/node@26.6.7':
     dependencies:
       undici-types: 8.9.0
@@ -8092,7 +8085,7 @@ snapshots:
 
   '@types/ws@8.18.1':
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.7
 
   '@types/yargs-parser@21.0.3': {}
 
@@ -8355,7 +8348,7 @@ snapshots:
 
   buffer-image-size@0.6.4:
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.7
 
   busboy@1.6.0:
     dependencies:
@@ -9064,7 +9057,7 @@ snapshots:
 
   happy-dom@20.14.6:
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.7
       '@types/whatwg-mimetype': 3.0.2
       '@types/ws': 8.18.1
       buffer-image-size: 0.6.4
@@ -9099,16 +9092,16 @@ snapshots:
     dependencies:
       parse-passwd: 1.0.0
 
-  hono@4.13.22: {}
+  hono@4.13.23: {}
 
-  honox@0.1.63(hono@4.13.22)(miniflare@4.20260714.0)(supports-color@10.2.2)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1)))):
+  honox@0.1.63(hono@4.13.23)(miniflare@4.20260714.0)(supports-color@10.2.2)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1)))):
     dependencies:
       '@babel/generator': 7.29.1
       '@babel/parser': 7.29.3
       '@babel/traverse': 7.29.0(supports-color@10.2.2)
       '@babel/types': 7.29.0
-      '@hono/vite-dev-server': 0.25.3(hono@4.13.22)(miniflare@4.20260714.0)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1))))
-      hono: 4.13.22
+      '@hono/vite-dev-server': 0.25.3(hono@4.13.23)(miniflare@4.20260714.0)(wrangler@4.168.0(@types/node@26.6.7)(vitest@5.1.1(@types/node@26.6.7)(happy-dom@20.14.6)(jsdom@30.1.2(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@26.6.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.77.4)(terser@5.46.0)(tsx@4.23.15)(yaml@2.9.1))))
+      hono: 4.13.23
       jsonc-parser: 3.3.1
       precinct: 12.2.0(supports-color@10.2.2)
     optionalDependencies:
