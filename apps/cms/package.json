@@ -44,8 +44,8 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
-    "@types/node": "26.6.11",
+    "@playwright/test": "1.66.0",
+    "@types/node": "26.6.12",
     "@types/nodemailer": "^8.0.2",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
