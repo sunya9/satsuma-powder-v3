@@ -18,7 +18,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "clsx": "^2.1.1",
     "csstype": "^3.2.4",
-    "hono": "^5.0.0",
+    "hono": "^5.0.3",
     "honox": "0.1.63",
     "satori": "^0.64.3",
     "tailwind-merge": "^3.7.3",
