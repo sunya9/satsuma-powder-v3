@@ -47,7 +47,7 @@
     "@playwright/test": "1.65.2",
     "@types/node": "26.6.11",
     "@types/nodemailer": "^8.0.2",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "typescript": "catalog:",
     "vitest": "catalog:",
