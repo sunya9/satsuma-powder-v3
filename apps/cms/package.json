@@ -29,7 +29,7 @@
     "test:int": "vitest run --config ./vitest.config.mts"
   },
   "dependencies": {
-    "@opennextjs/cloudflare": "^1.21.0",
+    "@opennextjs/cloudflare": "^1.21.2",
     "@payloadcms/db-sqlite": "3.97.0",
     "@payloadcms/next": "3.97.0",
     "@payloadcms/plugin-seo": "3.97.0",
