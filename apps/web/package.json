@@ -29,7 +29,7 @@
     "@hono/vite-dev-server": "^0.27.0",
     "@hono/vite-ssg": "^0.3.3",
     "typescript": "catalog:",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "catalog:",
     "wrangler": "catalog:"
   }
